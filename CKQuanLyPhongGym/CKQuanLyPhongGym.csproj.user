@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="FormForgotPassword .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormRegister.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserControlEquipment.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControlHome.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControlMember.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControlPackage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControlRegisterpackage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControlSchedule.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControlStaff.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControlStatistic.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,12 @@
+C:\Users\PC\source\repos\GymNew\Gym.Entities\bin\Debug\net8.0\Gym.Entities.deps.json
+C:\Users\PC\source\repos\GymNew\Gym.Entities\bin\Debug\net8.0\Gym.Entities.dll
+C:\Users\PC\source\repos\GymNew\Gym.Entities\bin\Debug\net8.0\Gym.Entities.pdb
+C:\Users\PC\source\repos\GymNew\Gym.Entities\obj\Debug\net8.0\Gym.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\source\repos\GymNew\Gym.Entities\obj\Debug\net8.0\Gym.Entities.AssemblyInfoInputs.cache
+C:\Users\PC\source\repos\GymNew\Gym.Entities\obj\Debug\net8.0\Gym.Entities.AssemblyInfo.cs
+C:\Users\PC\source\repos\GymNew\Gym.Entities\obj\Debug\net8.0\Gym.Entities.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\GymNew\Gym.Entities\obj\Debug\net8.0\Gym.Entities.dll
+C:\Users\PC\source\repos\GymNew\Gym.Entities\obj\Debug\net8.0\refint\Gym.Entities.dll
+C:\Users\PC\source\repos\GymNew\Gym.Entities\obj\Debug\net8.0\Gym.Entities.pdb
+C:\Users\PC\source\repos\GymNew\Gym.Entities\obj\Debug\net8.0\ref\Gym.Entities.dll
+C:\Users\PC\source\repos\GymNew\Gym.Entities\obj\Debug\net8.0\Gym.Entities.sourcelink.json
